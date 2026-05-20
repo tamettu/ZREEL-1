@@ -1,0 +1,60 @@
+# =========================================================================
+# Project Codename: REEL-1 (mgsqjhm1) - Unity + SQLite Gitignore
+# =========================================================================
+
+# --- Unity 核心暫存與自動生成檔案 (絕對不可上傳) ---
+[LogS]/
+[L]ibrary/
+[R]ecording/
+[O]bj/
+[B]uild/
+[B]uilds/
+[L]ogs/
+[U]serSettings/
+MemoryCaptures/
+AssetBundles/
+Generated/
+
+# --- 企劃與開發工具暫存 ---
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+.node_made/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.com.unity.ide.vscode/
+
+# --- OS 系統產生的垃圾檔案 ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# =========================================================================
+# --- 硬核核心：SQLite 與 數據流管理 (特別為你的 SQL 核心設計) ---
+# =========================================================================
+
+# 1. 排除運行時產生的 SQLite 暫存檔（寫入時產生的日誌）
+*.db-journal
+*.db-wal
+*.db-shm
+
+# 2. 【核心策略】關於你的 mgsqjhm1_runtime.db 資料庫：
+# 如果你想把資料庫當成「純白紙藍圖」傳上去，讓別人下載後自動有表結構，請刪除下方的註解。
+# 如果你希望玩家的本地存檔、測試數值完全留在本機，不污染 GitHub，請保持下方這行生效：
+*.db
+
+# (備註：如果你想上傳一個初始化的空白資料庫，可以把它命名為 template.db 
+# 並在程式啟動時，檢查若沒有 runtime.db，就複製 template.db 過去)
